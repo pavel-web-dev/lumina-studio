@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMINA — Студия маникюра и эстетики</title>
+<style>
+:root{--bg:#fdfaf7;--card:#fff;--soft:#f7efe9;--text:#2c2421;--muted:#786a64;--acc:#c87d6b;--acc2:#a85f4e;--bdr:#ecdcd3}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:rgba(253,250,247,.95);border-bottom:1px solid var(--bdr);position:sticky;top:0;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-size:21px;font-weight:800;letter-spacing:2px}.logo span{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:12px 22px;border-radius:12px;font-weight:600;border:none;cursor:pointer;font-size:15px}
+.btn:hover{background:var(--acc2)}.btn2{background:transparent;color:var(--text);border:1px solid var(--bdr)}
+.hero{padding:48px 0;display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+.tag{display:inline-block;background:var(--soft);color:var(--acc2);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:600;margin-bottom:14px;border:1px solid var(--bdr)}
+h1{font-size:38px;line-height:1.15;margin-bottom:16px}.sub{color:var(--muted);font-size:16px;margin-bottom:24px}
+.stats{display:flex;gap:24px;margin-top:24px;padding-top:18px;border-top:1px solid var(--bdr)}
+.stats strong{display:block;font-size:20px;color:var(--acc2)}.stats span{font-size:12px;color:var(--muted)}
+.box{background:var(--card);border:1px solid var(--bdr);border-radius:20px;padding:26px;box-shadow:0 12px 30px rgba(84,52,41,.07)}
+.inp{width:100%;padding:12px 14px;border:1px solid var(--bdr);border-radius:11px;margin-bottom:10px;font-size:14px;background:var(--bg)}
+.sec{padding:36px 0}h2{font-size:28px;margin-bottom:6px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--bdr);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.card small{color:var(--acc2);font-weight:600}.card h4{font-size:17px;margin:6px 0}.card p{font-size:13px;color:var(--muted);margin-bottom:14px}
+.price{font-size:19px;font-weight:800;color:var(--acc2)}
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.opt{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border:1px solid var(--bdr);border-radius:12px;margin-bottom:10px;cursor:pointer;background:var(--bg)}
+.opt input{accent-color:var(--acc);width:17px;height:17px;margin-right:10px}
+.sum{background:var(--soft);border:1px solid var(--bdr);border-radius:18px;padding:24px}
+.tot{font-size:34px;font-weight:800;margin:4px 0}.slots{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.slot{padding:7px 12px;border-radius:9px;border:1px solid var(--bdr);background:#fff;font-size:13px;font-weight:600;cursor:pointer}
+.slot.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+footer{border-top:1px solid var(--bdr);padding:24px 0;text-align:center;color:var(--muted);font-size:13px;margin-top:20px}
+#msg{position:fixed;bottom:20px;right:20px;background:var(--text);color:#fff;padding:12px 18px;border-radius:11px;font-size:14px;display:none}
+@media(max-width:850px){.hero,.calc{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">LUMINA<span>.</span></div>
+  <div style="display:flex;align-items:center;gap:16px">
+    <span style="font-weight:600;font-size:14px">+7 (999) 000-11-22</span>
+    <a href="#calc" class="btn">Рассчитать визит</a>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="tag">Стерильность 100% по СанПиН · Гарантия 14 дней</span>
+      <h1>Идеальный маникюр с бережным укреплением за 90 минут</h1>
+      <p class="sub">Комбинированный и аппаратный маникюр, выравнивание базой, смарт-педикюр и оформление бровей в уютной студии в центре города.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a href="#calc" class="btn">Онлайн-запись и расчёт</a>
+        <a href="#srv" class="btn btn2">Прайс-лист услуг</a>
+      </div>
+      <div class="stats">
+        <div><strong>4.9 ★</strong><span>320+ отзывов</span></div>
+        <div><strong>180+</strong><span>оттенков гель-лаков</span></div>
+        <div><strong>-15%</strong><span>на первый визит</span></div>
+      </div>
+    </div>
+    <div class="box">
+      <h3 style="margin-bottom:4px">Быстрая запись к мастеру</h3>
+      <p style="font-size:13px;color:var(--muted);margin-bottom:14px">Подберём удобное окошко на сегодня или завтра за 3 минуты</p>
+      <input id="qName" class="inp" placeholder="Ваше имя">
+      <input id="qTel" class="inp" placeholder="+7 (___) ___-__-__">
+      <select id="qSrv" class="inp">
+        <option>Маникюр + покрытие гель-лак (1 900 ₽)</option>
+        <option>Укрепление твёрдым гелем (2 300 ₽)</option>
+        <option>Смарт-педикюр с покрытием (2 600 ₽)</option>
+        <option>Архитектура и окрашивание бровей (1 200 ₽)</option>
+      </select>
+      <button class="btn" style="width:100%" onclick="sendQ()">Записаться со скидкой 15%</button>
+    </div>
+  </section>
+
+  <section id="srv" class="sec">
+    <h2>Популярные процедуры</h2>
+    <p style="color:var(--muted)">Фиксированная стоимость без скрытых доплат за выравнивание</p>
+    <div class="grid4">
+      <div class="card"><div><small>Хит студии · 1.5 ч</small><h4>Маникюр + гель-лак</h4><p>Комби-обработка, бережное выравнивание и однотонное покрытие.</p></div><div class="price">1 900 ₽</div></div>
+      <div class="card"><div><small>Стойкость 4 недели · 2 ч</small><h4>Укрепление гелем</h4><p>Восстановление архитектуры, ремонт трещин и идеальный блик.</p></div><div class="price">2 300 ₽</div></div>
+      <div class="card"><div><small>Гладкие стопы · 1.5 ч</small><h4>Смарт-педикюр</h4><p>Деликатная обработка дисками, уход за пальчиками и покрытие.</p></div><div class="price">2 600 ₽</div></div>
+      <div class="card"><div><small>Комплекс · 45 мин</small><h4>Брови: форма + краска</h4><p>Подбор естественной формы, коррекция и стойкое окрашивание.</p></div><div class="price">1 200 ₽</div></div>
+    </div>
+  </section>
+
+  <section id="calc" class="sec">
+    <div class="box calc">
+      <div>
+        <h2 style="margin-bottom:4px">Конструктор записи</h2>
+        <p style="color:var(--muted);margin-bottom:16px">Отметьте процедуры, чтобы сразу узнать цену и длительность</p>
+        <label class="opt"><span><input type="checkbox" checked data-p="1900" data-t="90" onchange="recalc()">Маникюр с покрытием гель-лак</span><b>1 900 ₽ · 90 мин</b></label>
+        <label class="opt"><span><input type="checkbox" data-p="300" data-t="15" onchange="recalc()">Снятие старого покрытия</span><b>300 ₽ · 15 мин</b></label>
+        <label class="opt"><span><input type="checkbox" checked data-p="500" data-t="25" onchange="recalc()">Укрепление твёрдым гелем / базой</span><b>500 ₽ · 25 мин</b></label>
+        <label class="opt"><span><input type="checkbox" data-p="400" data-t="20" onchange="recalc()">Дизайн: френч / втирка / стемпинг</span><b>400 ₽ · 20 мин</b></label>
+        <label class="opt"><span><input type="checkbox" data-p="1200" data-t="45" onchange="recalc()">Оформление и окрашивание бровей</span><b>1 200 ₽ · 45 мин</b></label>
+      </div>
+      <div class="sum">
+        <div style="font-size:12px;color:var(--muted);text-transform:uppercase">Итоговая стоимость</div>
+        <div id="totP" class="tot">2 400 ₽</div>
+        <div id="totT" style="color:var(--acc2);font-weight:600;margin-bottom:14px">Длительность: ~115 минут</div>
+        <div style="font-size:13px;font-weight:600">Свободные окошки на завтра:</div>
+        <div class="slots">
+          <button type="button" class="slot on" onclick="pickSlot(this)">11:00</button>
+          <button type="button" class="slot" onclick="pickSlot(this)">14:30</button>
+          <button type="button" class="slot" onclick="pickSlot(this)">17:00</button>
+          <button type="button" class="slot" onclick="pickSlot(this)">19:15</button>
+        </div>
+        <button class="btn" style="width:100%" onclick="sendC()">Забронировать время</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>LUMINA · Студия маникюра и эстетики · Ежедневно с 10:00 до 21:00</footer>
+<div id="msg"></div>
+
+<script>
+let slot='11:00';
+function recalc(){let p=0,t=0;document.querySelectorAll('.opt input:checked').forEach(e=>{p+=+e.dataset.p;t+=+e.dataset.t});document.getElementById('totP').textContent=p.toLocaleString('ru-RU')+' ₽';document.getElementById('totT').textContent='Длительность: ~'+t+' минут'}
+function setSlot(b){document.querySelectorAll('.slot').forEach(s=>s.classList.remove('on'));b.classList.add('on');slot=b.textContent}
+function note(txt){const m=document.getElementById('msg');m.textContent=txt;m.style.display='block';setTimeout(()=>m.style.display='none',3500)}
+function sendQ(){const n=document.getElementById('qName').value.trim(),t=document.getElementById('qTel').value.trim();if(!n||!t){note('Укажите имя и телефон для записи');return}note('Спасибо, '+n+'! Мы напишем вам через 3 минуты.')}
+function sendC(){note('Окошко на '+slot+' ('+document.getElementById('totP').textContent+') забронировано!')}
+</script>
+</body>
+</html>
